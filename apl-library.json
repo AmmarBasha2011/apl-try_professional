@@ -1,0 +1,20 @@
+{
+  "name": "try_professional",
+  "package": "try-professional",
+  "version": "1.0.0",
+  "title": "مكتبة try_professional للغة APL",
+  "description": "مكتبة try_professional للغة APL. كلمات عربية للغة APL تلف حزمة try_professional.",
+  "entry": "try_professional_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "try-professional"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "try_professional"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-try_professional"
+}
