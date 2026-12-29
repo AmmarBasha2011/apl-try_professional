@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة try_professional للغة APL
 
 مكتبة try_professional للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `try_professional`.
